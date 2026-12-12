@@ -523,6 +523,20 @@ button,input,select,textarea{font-family:inherit}
   color:#ff9aa5;
   box-shadow:inset 0 1px 0 rgba(219,238,255,.07),0 4px 12px rgba(0,3,14,.22);
 }
+
+/* Replace the blue outline glow with a soft gradient halo. */
+.searchbox{isolation:isolate}
+.searchbox::before{
+  content:"";
+  position:absolute;inset:-7px;z-index:-1;pointer-events:none;border-radius:19px;
+  background:linear-gradient(105deg,rgba(28,153,255,.24) 0%,rgba(50,96,255,.14) 52%,rgba(24,128,255,.20) 100%);
+  filter:blur(14px);opacity:.85;
+}
+.search,.search:hover,.search:focus{
+  border-color:rgba(151,190,225,.16);
+  box-shadow:inset 0 1px 0 rgba(190,223,255,.045);
+}
+.search:focus-visible{outline:2px solid rgba(168,195,220,.5);outline-offset:3px}
 </style>
 </head>
 <body>
