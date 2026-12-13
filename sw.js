@@ -1,4 +1,4 @@
-const CACHE = 'simple-zayavki-criteria-v13';
+const CACHE = 'simple-zayavki-criteria-v14';
 const ASSETS = ['./', './index.html', './manifest.webmanifest'];
 const XLSX_URL = 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
 self.addEventListener('install', event => {
